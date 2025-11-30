@@ -1,0 +1,35 @@
+
+
+https://github.com/freeCodeCamp/freeCodeCamp
+
+https://github.com/EbookFoundation/free-programming-books
+
+https://github.com/jwasham/coding-interview-university
+
+https://github.com/sindresorhus/awesome
+
+https://github.com/kamranahmedse/developer-roadmap
+	The developer roadmap repository contains interactive guides and even quizzes to help you
+
+https://github.com/public-apis/public-apis
+	Public APIs repository contains a massive list of free APIs that you can use for your own projects.
+https://github.com/donnemartin/system-design-primer
+
+https://github.com/facebook/react
+	A JavaScript library for building user interfaces
+https://github.com/codecrafters-io/build-your-own-x
+	Build Your Own <insert technology here>, you can hack at your favorite technology and try to rebuild it from scratch.
+https://github.com/tensorflow/tensorflow
+	Tensorflow is an an end-to-end open source platform for machine learning.
+https://github.com/getify/You-Dont-Know-JS
+
+https://github.com/trekhleb/javascript-algorithms
+
+https://github.com/twbs/bootstrap
+
+https://github.com/vinta/awesome-python
+
+https://github.com/ohmyzsh/ohmyzsh
+
+https://github.com/sindresorhus/awesome-whisper
+	speech recognition

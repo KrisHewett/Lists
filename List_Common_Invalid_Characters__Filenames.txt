@@ -1,0 +1,26 @@
+❌ Characters Not Allowed in Filenames (Windows)
+These characters are explicitly disallowed in filenames and folder names:
+\ (backslash)
+/ (forward slash)
+: (colon)
+* (asterisk)
+? (question mark)
+" (double quote)
+< (less than)
+> (greater than)
+| (vertical bar or pipe)
+
+⚠️ Additional Restrictions (Windows)
+Reserved filenames (case-insensitive):
+CON, PRN, AUX, NUL
+COM1 to COM9
+LPT1 to LPT9
+Trailing spaces or periods are not allowed (e.g., report .txt or report.).
+Maximum path length: Traditionally 260 characters (can be extended with configuration).
+
+✅ Safe Characters to Use
+Letters (A–Z, a–z)
+Numbers (0–9)
+Underscore _
+Hyphen -
+Period . (except at the end of the filename)
